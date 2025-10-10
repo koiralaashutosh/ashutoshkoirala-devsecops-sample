@@ -12,9 +12,9 @@
   "author": "Ashutosh Koirala",
   "license": "MIT",
   "dependencies": {
-    "express": "4.17.0",
-    "lodash": "4.17.11",
-    "minimatch": "3.0.4"
+    "express": "4.20.0",
+    "lodash": "4.17.21",
+    "minimatch": "3.0.5"
   },
   "devDependencies": {
     "snyk": "^1.685.0"
