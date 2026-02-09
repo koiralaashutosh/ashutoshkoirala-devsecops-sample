@@ -14,7 +14,7 @@
   "dependencies": {
     "express": "4.20.0",
     "lodash": "4.17.21",
-    "minimatch": "3.0.5"
+    "minimatch": "10.1.2"
   },
   "devDependencies": {
     "snyk": "^1.685.0"
